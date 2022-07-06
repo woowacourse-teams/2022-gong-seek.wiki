@@ -4,7 +4,7 @@
 ### Request
 ```json
 { 
-  “url” : “github redirect url”
+    "url" : "github redirect url"
 }
 ```
 ### Response
