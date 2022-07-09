@@ -12,6 +12,7 @@
 - [개발 컨벤션](https://github.com/woowacourse-teams/2022-gong-seek/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### 회의록
+- [스프린트 2 목표](https://github.com/woowacourse-teams/2022-gong-seek/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-2-%EB%AA%A9%ED%91%9C)
 - [2022-07-08](https://github.com/woowacourse-teams/2022-gong-seek/wiki/2022.07.07(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2022-07-07](https://github.com/woowacourse-teams/2022-gong-seek/wiki/2022.07.07(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2022-07-06](https://github.com/woowacourse-teams/2022-gong-seek/wiki/2022.07.06(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
