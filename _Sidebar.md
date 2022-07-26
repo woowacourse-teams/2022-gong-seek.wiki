@@ -13,6 +13,7 @@
 
 ### 회의록
 - [2022-07-25](https://github.com/woowacourse-teams/2022-gong-seek/wiki/2022-07-25(%EC%9B%94))
+- [2022-07-22](https://github.com/woowacourse-teams/2022-gong-seek/wiki/2022-07-22(%EA%B8%88))
 - [2022-07-21](https://github.com/woowacourse-teams/2022-gong-seek/wiki/2022-07-21)
 - [2022-07-20](https://github.com/woowacourse-teams/2022-gong-seek/wiki/2022-07-20-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2022-07-19](https://github.com/woowacourse-teams/2022-gong-seek/wiki/2022-07-19)
