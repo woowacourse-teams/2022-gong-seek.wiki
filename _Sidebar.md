@@ -12,6 +12,7 @@
 - [개발 컨벤션](https://github.com/woowacourse-teams/2022-gong-seek/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### 회의록
+- [2022-08-04](https://github.com/woowacourse-teams/2022-gong-seek/wiki/2022.08.04)
 - [2022-08-03](https://github.com/woowacourse-teams/2022-gong-seek/wiki/2022-08-03(%EC%88%98))
 - [2022-08-02](https://github.com/woowacourse-teams/2022-gong-seek/wiki/2022-08-02(%ED%99%94))
 - [2022-07-27](https://github.com/woowacourse-teams/2022-gong-seek/wiki/2022-07-27(%EC%88%98))
