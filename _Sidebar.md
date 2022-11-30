@@ -3,7 +3,6 @@
 
 ### 문서
 - [공식! 어떻게 탄생했을까?](https://github.com/woowacourse-teams/2022-gong-seek/wiki/%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B3%B5%EC%8B%9D%EC%9D%B4-%ED%83%84%EC%83%9D%ED%96%88%EC%9D%84%EA%B9%8C%3F)
-- [시나리오](https://github.com/woowacourse-teams/2022-gong-seek/wiki/%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 - [API 명세서](https://github.com/woowacourse-teams/2022-gong-seek/wiki/API-%EB%AA%85%EC%84%B8)
 - [ERD](https://github.com/woowacourse-teams/2022-gong-seek/wiki/ERD)
 
